@@ -5,7 +5,6 @@ DS2023 Final Project on PGA Golf EDA
 ## Main Collaborators:
 Sahil Sardar, Austin Genova, Will Chappell, Conner Elling, Ben Chapuis
 
-
 ## High-Level Research Questions (Task Level)
 1) Which golf skills most strongly drive scoring success on the PGA Tour?
 2) How does an individual player’s performance compare to other players and to the tour overall?
